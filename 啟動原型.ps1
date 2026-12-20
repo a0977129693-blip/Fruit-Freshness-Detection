@@ -1,0 +1,1 @@
+﻿& (Join-Path $PSScriptRoot "啟動原型.cmd")
